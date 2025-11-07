@@ -1,5 +1,68 @@
-# dependencies
-/node_modules
+# -----------------------------
+# Flipkart-MERN .gitignore
+# Comprehensive MERN template (root)
+# -----------------------------
 
-# local env files
+# Node dependencies
+node_modules/
+
+# Explicit frontend/backend node_modules (safe/explicit paths)
+frontend/node_modules/
+backend/node_modules/
+
+# Production build outputs
+frontend/build/
+/build/
+/dist/
+
+# Next.js (if used)
+.next/
+
+# Parcel / cache
+.parcel-cache/
+.cache/
+
+# Testing
+/coverage/
+
+# Environment files
+.env
+.env.*
 /backend/config/config.env
+frontend/.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor folders
+.vscode/
+.idea/
+
+# Misc
+*.log
+*.tgz
+
+# Local editor/temp files
+*.swp
+*.swo
+die-on-term
+
+# Uploaded media / user uploads (if any)
+uploads/
+
+# Database files
+*.sqlite
+*.db
+
+# macOS Finder metadata
+.AppleDouble
+.LSOverride
+
+# End
